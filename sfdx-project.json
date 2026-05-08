@@ -1,0 +1,12 @@
+{
+  "name": "ai-context-builder",
+  "namespace": "",
+  "packageDirectories": [
+    {
+      "path": "force-app",
+      "default": true
+    }
+  ],
+  "sfdcLoginUrl": "https://login.salesforce.com",
+  "sourceApiVersion": "60.0"
+}

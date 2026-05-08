@@ -1,0 +1,10 @@
+# Optional manual edges merged after auto-linking.
+# Example:
+# edges:
+#   - from: "ApexClass:InvoiceService"
+#     to:
+#       - "CustomObject:Invoice__c"
+#       - "CustomObject:Account"
+#     reason: "Tax workflow canonical deps"
+
+edges: []

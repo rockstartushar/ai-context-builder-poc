@@ -1,0 +1,21 @@
+{
+  "name": "ai-context-builder",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "POC: assemble Salesforce + Git + Jira context for Cursor",
+  "scripts": {
+    "context:build": "node scripts/build-context.mjs",
+    "context:fast": "node scripts/build-context.mjs --fast",
+    "test": "node --test tests/"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@anthropic-ai/tokenizer": "^0.0.4",
+    "fast-xml-parser": "^4.5.1",
+    "glob": "^11.0.0",
+    "yaml": "^2.6.1"
+  }
+}

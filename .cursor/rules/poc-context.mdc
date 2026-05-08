@@ -1,0 +1,11 @@
+---
+description: Use grounded Salesforce context from output/final-context.md when editing Apex or metadata
+globs:
+  - "**/*.cls"
+  - "**/*.trigger"
+  - "**/*-meta.xml"
+---
+
+When changing Salesforce code or metadata in this workspace, prefer grounding in **`output/final-context.md`** (use `@output/final-context.md` in chat when that file exists).
+
+Do not invent Custom Object or field API names; align with the **Salesforce schema** section and **Apex signatures** in that bundle. Follow **Org standards** snippets when present.

@@ -1,0 +1,42 @@
+# Copy values for your sandbox and repo. Paths can be absolute or relative to repo root.
+
+salesforce:
+  # Target org: sf org alias (see `sf org list`)
+  targetOrg: "sfdemoorg"
+  apiVersion: "60.0"
+  # Metadata members for sf project retrieve start -m ...
+  # Only list components that exist in the org (sf warns and skips missing names).
+  members:
+    - "CustomObject:Account"
+    # Uncomment when these exist in sfdemoorg (or swap for your real API names):
+    # - "CustomObject:Invoice__c"
+    # - "ApexClass:InvoiceService"
+
+paths:
+  # Git repository root to snapshot (usually this repo or your Salesforce project repo)
+  gitRepoRoot: "."
+  defaultBranch: "main"
+
+jira:
+  # Cloud URL without trailing slash
+  baseUrl: "https://your-domain.atlassian.net"
+  issueKey: "PROJ-123"
+
+limits:
+  maxCommits: 20
+  maxChangedFiles: 200
+  # Soft budget for assemble pruning (character estimate; tokenizer runs on final md)
+  targetTokens: 50000
+  graphMaxDepth: 2
+  graphMaxNodes: 40
+
+intent:
+  # Default user intent for context assembly (override with --intent "...")
+  default: "Work with Account data model (custom fields, validation) consistent with retrieved schema."
+
+standards:
+  # Markdown snippets injected into final-context (fflib placeholder until team provides golden samples)
+  snippetsDir: "standards"
+
+# Optional seed node ids for linking expansion (e.g. CustomObject:Invoice__c, ApexClass:InvoiceService)
+seeds: []
